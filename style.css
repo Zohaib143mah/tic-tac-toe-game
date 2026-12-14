@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: linear-gradient(100deg, orange, blue, yellow);
+    background-size: 300% 300%;
+    text-align: center;
+}
+
+.container {
+    height: 70vh;
+    /* border: 2px solid black; */
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    font-size: 8vmin;
+    color: white;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+    transition: 0.3s;
+
+}
+.box:hover{
+    height: 18.4vmin;
+    width: 18.4vmin;
+    background-color: #fff3b0;
+}
+
+h1{
+    color: white;
+    font-weight: 800;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 48px;
+    letter-spacing: 1px;
+}
+
+#resetBtn{
+    width: 12rem;
+    height: 50px;
+    gap: 5rem;
+    border-radius: 1.5rem;
+    border: none;
+    color: white;
+    font-size: 25px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+}
+
+#resetBtn:hover{
+    cursor: pointer;
+    width: 12.4rem;
+    height: 50.4px;
+    transition: 0.4s;
+    background-color: #fff3b0;
+    color: black;
+}
+
+.btn-section{
+    letter-spacing: 24px;
+}
+
+.msg-container{
+    padding-bottom: 50px;
+}
+#msg{
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.hide{
+    display: none;
+}
