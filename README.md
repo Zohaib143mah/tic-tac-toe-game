@@ -49,7 +49,9 @@ Through this project, I practiced:
 - Improve the user interface.
 - Add sound effects.
 - Add a score-tracking system.
+## Project Screenshot
 
+![Project Screenshot](screenshots/screenshot.png)
 ## Author
 
 **Zohaib Ahmad**
