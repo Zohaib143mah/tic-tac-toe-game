@@ -45,7 +45,7 @@ Through this project, I practiced:
 
 ## Future Improvements
 
-- Add a single-player mode with computer opponent.
+- Add a double players functionality
 - Improve the user interface.
 - Add sound effects.
 - Add a score-tracking system.
